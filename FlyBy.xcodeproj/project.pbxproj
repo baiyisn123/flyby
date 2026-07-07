@@ -1,0 +1,973 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		008AECAEE13C54A155804B21 /* SessionWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = D242FA6FBAD30D045C410A11 /* SessionWatcher.swift */; };
+		00C45FD35CB0F9C5F764F070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */,
+				C46CC67AE577BFA9635D677D /* FlyBy.app */,
+				0B72F47DB7690300F271BF65 /* flyby */,
+				E1EE0578D15267062279C74C /* FlyByCoreTests.xctest */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		00D6BAFD29986414329FB4A9 /* FlightSourceVisualProfileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightSourceVisualProfileTests.swift"; sourceTree = "<group>"; };
+		017CA6659A3C27523656134B /* FlightLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightLogStore.swift"; sourceTree = "<group>"; };
+		058C3B00E69B3A6CE0290FB6 /* FlyByApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F40D8FB3F4A18B6D043337 /* FlyByApp.swift */; };
+		0600DB7788D0392D539B8F7F /* Xcode */ = {
+			isa = PBXGroup;
+			children = (
+				4882C8AC2642543D0CE6C801 /* Info.plist */,
+				7CBE922C1EC276FA79869254 /* FlyBy.entitlements */,
+				1B5991EB8A3606BC1BFB31C7 /* FlyByCLI.entitlements */,
+				B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */,
+				F87F045C4E32A32D652E593F /* ExportOptions-AppStore.plist */,
+			);
+			name = "Xcode";
+			sourceTree = "<group>";
+		};
+		088911A07D929B13C0CC0423 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA5DFB4459E99E997BFB2244;
+			remoteInfo = FlyByCore;
+		};
+		0971D0505291EB09696A9F9D /* CLIBridgeStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3849D4D1E5BDCE09C127B438 /* CLIBridgeStatus.swift */; };
+		0AD532BE5937480D2729E93A /* FlyByPreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F154A51B37A442219C6C74BA /* FlyByPreferencesStore.swift */; };
+		0B2FD7254359CCB9F21CA834 /* SystemContextDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841845D2E49978CA48295081 /* SystemContextDetectorTests.swift */; };
+		0B72F47DB7690300F271BF65 /* flyby */ = {isa = PBXFileReference; explicitFileType = compiled.mach-o.executable; includeInIndex = 0; path = "flyby"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B8344C20B11DD762983283B /* SystemContextDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF59183612C5D12987FD46A /* SystemContextDetector.swift */; };
+		0D1B3F10495B1414BD7CDFA2 /* FlyByCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EE94A99ED9656C210BA3442 /* Build configuration list for FlyByCoreTests */;
+			buildPhases = (
+				76E61DF247CF72ADAEAB8EFC /* Sources */,
+				FA1A5B5476AC2AE14A4D98D6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				67D93C93150E62720D6E93FC /* PBXTargetDependency */,
+			);
+			name = FlyByCoreTests;
+			productName = FlyByCoreTests;
+			productReference = E1EE0578D15267062279C74C /* FlyByCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0E1C5DF202C1097B71D462B3 /* CLIInstallCommandFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9933E2AA534FC4A7FF90EA1 /* CLIInstallCommandFactory.swift */; };
+		0F136F89860E0AD5FE7696B9 /* FlightTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightTimer.swift"; sourceTree = "<group>"; };
+		0FB2A31D35D4AB65ED7B96C4 /* SVGPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SVGPath.swift"; sourceTree = "<group>"; };
+		139812D0E6F834B40F3F6322 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA5DFB4459E99E997BFB2244;
+			remoteInfo = FlyByCore;
+		};
+		13BF89A5DBE8771FB1B3DBC4 /* SVGPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB2A31D35D4AB65ED7B96C4 /* SVGPath.swift */; };
+		148191D945516A5A0BEAA2C0 /* LocalTriggerServerLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA680724E212467AF6A82C19 /* LocalTriggerServerLifecycleTests.swift */; };
+		15023FC9D92CF19EAB117C14 /* FlightUnreadTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7911898F1EA7D3F8C5D847B7 /* FlightUnreadTrackerTests.swift */; };
+		16916A125E837ABD4ACB74B4 /* SessionCompletionAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8106234F66E1DFF11AA0FB /* SessionCompletionAdapter.swift */; };
+		174A653A51316C696134B6B2 /* FlightLogStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightLogStoreTests.swift"; sourceTree = "<group>"; };
+		177012BFDAA35A6E47A6FCD3 /* ConsoleTimerTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/ConsoleTimerTab.swift"; sourceTree = "<group>"; };
+		1A0CAC9D427F11C8BB2A236B /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C91CA159032279DC018C869F /* LaunchAtLoginController.swift */; };
+		1AFBF67347CBCFEC630F3594 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 569930C9D570886CF4E6E0A3 /* Assets.xcassets */; };
+		1B5991EB8A3606BC1BFB31C7 /* FlyByCLI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Xcode/FlyByCLI.entitlements"; sourceTree = "<group>"; };
+		1F2AFB6523AFD82E50F1879D /* ConsoleStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75F23447F7DB38492F85504 /* ConsoleStateTests.swift */; };
+		1F983E5D2A3C00AC2660FDB3 /* GlassMenuControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Components/GlassMenuControls.swift"; sourceTree = "<group>"; };
+		22D02A9EFAC9B3FBBAEBE062 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				569930C9D570886CF4E6E0A3 /* Assets.xcassets */,
+				5FBEC638CFB524F3979CAC6D /* PrivacyInfo.xcprivacy */,
+			);
+			name = "Resources";
+			sourceTree = "<group>";
+		};
+		23583A108B93D68948DB1D96 /* CommandPaletteState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9595EF3E07ADA0D874BFFB58 /* CommandPaletteState.swift */; };
+		240F4475B33AF9C195746CAE /* MenuBarPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FDD55B68FD6C7BFEE169CCE /* MenuBarPanelController.swift */; };
+		25070AA268A52244A6638AD8 /* FlightHitTestingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE9E95927341402D42B9117E /* FlightHitTestingTests.swift */; };
+		253CE14FDE5C55BA2AF5CAAA /* libFlyByCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */; };
+		254ACF13C05D7C362B2AB065 /* LocalTriggerHTTPRequestParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/LocalTriggerHTTPRequestParser.swift"; sourceTree = "<group>"; };
+		26131393C26ED202FBB50E9D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				253CE14FDE5C55BA2AF5CAAA /* libFlyByCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		269D903EA441F1D7AE23098C /* LocalizationCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 829CD297CEEAC8A90E9563ED /* LocalizationCatalog.swift */; };
+		282A1AC07B35D6468E5D36F7 /* FlyByMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A550BD346E7485FE08BB955F /* FlyByMenuView.swift */; };
+		29319B37133303F47A531A23 /* LocalTriggerHTTPRequestParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/LocalTriggerHTTPRequestParserTests.swift"; sourceTree = "<group>"; };
+		2AE083BBAA2B3D76B9F855A6 /* FlyByCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/App/FlyByCommands.swift"; sourceTree = "<group>"; };
+		2CDE5ECF41646EA393A302A8 /* SVGPathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BF6DC30874022F8D03DA17 /* SVGPathTests.swift */; };
+		2D47D5EF4D73EC9F6FE27BF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */;
+				buildSettings = {
+					CODE_SIGN_ENTITLEMENTS = "Xcode/FlyByCLI.entitlements";
+					CODE_SIGN_STYLE = "Automatic";
+					CREATE_INFOPLIST_SECTION_IN_BINARY = "YES";
+					DEVELOPMENT_TEAM = "$(FLYBY_DEVELOPMENT_TEAM)";
+					ENABLE_APP_SANDBOX = "YES";
+					ENABLE_HARDENED_RUNTIME = "YES";
+					ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+					GENERATE_INFOPLIST_FILE = "YES";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					OTHER_CODE_SIGN_FLAGS = "$(inherited) -i $(PRODUCT_BUNDLE_IDENTIFIER)";
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
+					PRODUCT_BUNDLE_IDENTIFIER = "$(FLYBY_PRODUCT_BUNDLE_IDENTIFIER).CLI";
+					PRODUCT_MODULE_NAME = "FlyByCLI";
+					PRODUCT_NAME = "flyby";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Release;
+		};
+		2E29D4568400CE822F60587B /* FlightTimerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightTimerTests.swift"; sourceTree = "<group>"; };
+		3266C343FCD1DADF63257D2C /* libFlyByCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */; };
+		339581C16D51F0AB8945CDE0 /* FlightVisualColor+SwiftUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Components/FlightVisualColor+SwiftUI.swift"; sourceTree = "<group>"; };
+		364400775FFD06AB6AAE6C42 /* CommandPaletteStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/CommandPaletteStateTests.swift"; sourceTree = "<group>"; };
+		3849D4D1E5BDCE09C127B438 /* CLIBridgeStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/CLIBridgeStatus.swift"; sourceTree = "<group>"; };
+		3EE94A99ED9656C210BA3442 /* Build configuration list for target:FlyByCoreTests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3DA319EE7AA5CB2B96B558D /* Debug */,
+				51BBC24CD60323B4D9251043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		40D3062085925F3AC0B25016 /* FlightBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D838EE3CF9D7A9B0D05648C /* FlightBanner.swift */; };
+		41F4E3E3ECB3CAB64188750A /* UFOFlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/UFOFlightView.swift"; sourceTree = "<group>"; };
+		437E966E81087DA17A011A0B /* ConsoleHooksTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/ConsoleHooksTab.swift"; sourceTree = "<group>"; };
+		45279E57082B8173E8800429 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Preferences/SettingsWindowController.swift"; sourceTree = "<group>"; };
+		45A54D7F61784C72E9B557E0 /* SessionWatchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SessionWatchEngine.swift"; sourceTree = "<group>"; };
+		462FBB9613A6BC20B9082A54 /* LocalTriggerServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Networking/LocalTriggerServer.swift"; sourceTree = "<group>"; };
+		48595DFBE8B567ECEAD10677 /* CommandPaletteWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99903F123E3A1492378019E8 /* CommandPaletteWindowController.swift */; };
+		4882C8AC2642543D0CE6C801 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Xcode/Info.plist"; sourceTree = "<group>"; };
+		498CB0FF1C0FDE7775A94A99 /* FlyByCLI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1DE8B645771B108E13766E2 /* Build configuration list for FlyByCLI */;
+			buildPhases = (
+				AFAEC63F41CAF3445805EE5A /* Sources */,
+				26131393C26ED202FBB50E9D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C43FD5C921663C7B1A7C0840 /* PBXTargetDependency */,
+			);
+			name = FlyByCLI;
+			productName = FlyByCLI;
+			productReference = 0B72F47DB7690300F271BF65 /* flyby */;
+			productType = "com.apple.product-type.tool";
+		};
+		4AE03652BCD8E294A1FFDCD0 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799FF397ECD20FEBE1E0B7E2 /* CommandPaletteView.swift */; };
+		4B8106234F66E1DFF11AA0FB /* SessionCompletionAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SessionCompletionAdapter.swift"; sourceTree = "<group>"; };
+		4C7DCC828D7C2801AD6368C7 /* libFlyByCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */; };
+		4CE552DFBB8D7EA248D925A2 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 806E81F3C2DF7575920FDC18 /* XCTest.framework */; };
+		4DBEE87E17A160C76B0E3566 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 498CB0FF1C0FDE7775A94A99;
+			remoteInfo = FlyByCLI;
+		};
+		4DC06090CDECE6B432550A8F /* SessionWatchEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73E2B3B6042A2EB79C0DC5BE /* SessionWatchEngineTests.swift */; };
+		4E4A55156BB342FDED631DF1 /* SystemContextMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E56412D81C68260EA2CE6F13 /* SystemContextMonitor.swift */; };
+		4ECB6A349EA43808A52BC469 /* FlightStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAADF915ACA32FD27BDB135A /* FlightStats.swift */; };
+		4FDD55B68FD6C7BFEE169CCE /* MenuBarPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Menu/MenuBarPanelController.swift"; sourceTree = "<group>"; };
+		5008C96351A7ED89BEF54176 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCLI/main.swift"; sourceTree = "<group>"; };
+		50775CBFD587F9BC6C3925D9 /* SessionFileTailReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SessionFileTailReader.swift"; sourceTree = "<group>"; };
+		5191FEA983D6A4D992CEEA73 /* SVGShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D21E11A10F9E71B4F80C7D /* SVGShape.swift */; };
+		51BBC24CD60323B4D9251043 /* Release */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					BUNDLE_LOADER = "";
+					CODE_SIGN_STYLE = "Automatic";
+					GENERATE_INFOPLIST_FILE = "YES";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					PRODUCT_BUNDLE_IDENTIFIER = "app.flyby.FlyByCoreTests";
+					PRODUCT_NAME = "FlyByCoreTests";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+					TEST_HOST = "";
+				};
+			name = Release;
+		};
+		5200644D14674C97C178305B /* FlightScreenRoutingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F9CAB8A887701DB206A3E6 /* FlightScreenRoutingTests.swift */; };
+		5282328FE91B6FC16B4A99E8 /* FlyByPreferencesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlyByPreferencesStoreTests.swift"; sourceTree = "<group>"; };
+		5364AFD669566A60ADADD23D /* FlightLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 017CA6659A3C27523656134B /* FlightLogStore.swift */; };
+		53DED82A7D69A0737A8DB571 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5008C96351A7ED89BEF54176 /* main.swift */; };
+		54265AA6A0189A1F625EA573 /* FlightPresentationSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightPresentationSettingsTests.swift"; sourceTree = "<group>"; };
+		55693E56A7D0F8851DEE07B4 /* FlyBy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7AF2CCFE92A2AC3D4D76B32 /* Build configuration list for FlyBy */;
+			buildPhases = (
+				A4B28EBB6EC7395A9793310F /* Sources */,
+				925A50CD4B66E1CA4F909D3F /* Frameworks */,
+				E0A96E55A4EA1B1245A44B27 /* Resources */,
+				A93FC195A7E7B15F75ACEAAE /* Copy flyby CLI helper */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9B77F09AA328D747B62D033A /* PBXTargetDependency */,
+				8E33FCA82FEBBB339043DB37 /* PBXTargetDependency */,
+			);
+			name = FlyBy;
+			productName = FlyBy;
+			productReference = C46CC67AE577BFA9635D677D /* FlyBy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		56456C7D6CA0B60CC155EA23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					CODE_SIGN_STYLE = "Automatic";
+					DEFINES_MODULE = "YES";
+					ENABLE_TESTABILITY = "YES";
+					MACH_O_TYPE = "staticlib";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					PRODUCT_MODULE_NAME = "FlyByCore";
+					PRODUCT_NAME = "FlyByCore";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Debug;
+		};
+		566E52EDC1DEAD37EE562B7B /* FlightPreviewBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Components/FlightPreviewBanner.swift"; sourceTree = "<group>"; };
+		569930C9D570886CF4E6E0A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Sources/FlyByApp/Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		5755671C13DC11388FB6A73A /* FlightRequestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2D0A9DB8F93FE11E2B9117 /* FlightRequestTests.swift */; };
+		597FC413075DB56C0CCBAEA7 /* RocketFlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC97BD965C6FF9CDB9E22CE2 /* RocketFlightView.swift */; };
+		5AB1D254288C62BD4917952E /* MenuBarPanelPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Menu/MenuBarPanelPresenter.swift"; sourceTree = "<group>"; };
+		5B24D51792AECB7BEB59CA66 /* FlyByPortPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5F52689A6546BF2B51B36E0 /* FlyByPortPolicy.swift */; };
+		5C97CBD1FBCC46BC18340C37 /* FlyBySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Preferences/FlyBySettingsView.swift"; sourceTree = "<group>"; };
+		5D2E0355F91BD6A5B6037CEF /* FlightScreenRouting.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBFC83740F1333E403E40E2 /* FlightScreenRouting.swift */; };
+		5EF59183612C5D12987FD46A /* SystemContextDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SystemContextDetector.swift"; sourceTree = "<group>"; };
+		5FBEC638CFB524F3979CAC6D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Sources/FlyByApp/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		5FFE4234D44ED91CB8854ED4 /* SessionWatchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45A54D7F61784C72E9B557E0 /* SessionWatchEngine.swift */; };
+		609BF1B3374F966182ABCEC1 /* GlassMenuControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F983E5D2A3C00AC2660FDB3 /* GlassMenuControls.swift */; };
+		612F4F326FEC225778F9DFEB /* SessionCompletionAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD08326EA95A1C3C168357E /* SessionCompletionAdapterTests.swift */; };
+		6330A73C788774773E76EBBF /* ConsoleStatsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/ConsoleStatsTab.swift"; sourceTree = "<group>"; };
+		63A6BCEC8E1C3E9DB74C706E /* LocalTriggerHTTPRequestParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254ACF13C05D7C362B2AB065 /* LocalTriggerHTTPRequestParser.swift */; };
+		64F9CAB8A887701DB206A3E6 /* FlightScreenRoutingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightScreenRoutingTests.swift"; sourceTree = "<group>"; };
+		67C0D99AC4542C001E32767B /* LocalTriggerHTTPRequestParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29319B37133303F47A531A23 /* LocalTriggerHTTPRequestParserTests.swift */; };
+		67D93C93150E62720D6E93FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA5DFB4459E99E997BFB2244 /* FlyByCore */;
+			targetProxy = DB1B8F13956C7C839856863C /* PBXContainerItemProxy */;
+		};
+		6D838EE3CF9D7A9B0D05648C /* FlightBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Components/FlightBanner.swift"; sourceTree = "<group>"; };
+		6DFC4E07F5DBE07D91BD17CE /* FlightHitTesting.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A703299CF37BAE984C30D1 /* FlightHitTesting.swift */; };
+		6E2228D765A645747D0CA6D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FA8A9BDE42DF197A2DBE936 /* ConsoleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8457EEC02F6450B44A6B4849 /* ConsoleModels.swift */; };
+		70CD461186276CF13F6214C7 /* FlightAnimationSpecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightAnimationSpecTests.swift"; sourceTree = "<group>"; };
+		7198C1CEFB0B697960C8BC84 /* FlightStatsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightStatsStore.swift"; sourceTree = "<group>"; };
+		72FE8F9476A2FEBAEDFD8AFF /* FlightLogRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/FlightLogRow.swift"; sourceTree = "<group>"; };
+		7355458767D0B1C87624D640 /* SecurityScopedFolderAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A2A46F89F5E55AC4FE7DC9 /* SecurityScopedFolderAccess.swift */; };
+		73E2B3B6042A2EB79C0DC5BE /* SessionWatchEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SessionWatchEngineTests.swift"; sourceTree = "<group>"; };
+		7457990DA2FF24430FD945C8 /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/AppLanguage.swift"; sourceTree = "<group>"; };
+		74A8817F6A59BFEC7FBEFC3C /* Trapezoid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B5E81FE8892E0967920ED1C /* Trapezoid.swift */; };
+		74AF3592829BBD78B31AF5C8 /* FlightCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Overlay/FlightCanvasView.swift"; sourceTree = "<group>"; };
+		763B430F15B7F56594D53A47 /* SystemSafetyPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E07E7A00979F73E02DE92E5 /* SystemSafetyPolicyTests.swift */; };
+		76E61DF247CF72ADAEAB8EFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2A32E658CE722B15AEEF724 /* AircraftVariantTests.swift in Sources */,
+				8719F60725BCF01E49FF8D5F /* CLIArgumentParserTests.swift in Sources */,
+				BAE80B8ABFE925A72797514B /* CLIInstallCommandFactoryTests.swift in Sources */,
+				DB41D28241C1B078E56F97E7 /* CommandPaletteStateTests.swift in Sources */,
+				1F2AFB6523AFD82E50F1879D /* ConsoleStateTests.swift in Sources */,
+				D4D193FDFFD5E1FBDA398149 /* FlightAnimationSpecTests.swift in Sources */,
+				25070AA268A52244A6638AD8 /* FlightHitTestingTests.swift in Sources */,
+				FB0980AB69924A73B429938A /* FlightLogStoreTests.swift in Sources */,
+				EA822696618A765255904BB7 /* FlightPresentationSettingsTests.swift in Sources */,
+				5755671C13DC11388FB6A73A /* FlightRequestTests.swift in Sources */,
+				B851BA0894303213A5A2DF5C /* FlightSchedulerTests.swift in Sources */,
+				5200644D14674C97C178305B /* FlightScreenRoutingTests.swift in Sources */,
+				86D383FF2C547FDBF4C811B4 /* FlightSourceVisualProfileTests.swift in Sources */,
+				FFC2BCAA7205DAB28559AEDD /* FlightStatsTests.swift in Sources */,
+				D5126D1A1BA382C521D67107 /* FlightTimerTests.swift in Sources */,
+				15023FC9D92CF19EAB117C14 /* FlightUnreadTrackerTests.swift in Sources */,
+				BAE07EBD71CB54A6317C9F65 /* FlightViewInteractionTests.swift in Sources */,
+				C396678899A5D32002D08FED /* FlyByPreferencesStoreTests.swift in Sources */,
+				67C0D99AC4542C001E32767B /* LocalTriggerHTTPRequestParserTests.swift in Sources */,
+				148191D945516A5A0BEAA2C0 /* LocalTriggerServerLifecycleTests.swift in Sources */,
+				89D63F08756A1948E3D4FC05 /* LocalizationTests.swift in Sources */,
+				A94ED1388CEA034792EF5752 /* ReleaseMetadataTests.swift in Sources */,
+				2CDE5ECF41646EA393A302A8 /* SVGPathTests.swift in Sources */,
+				612F4F326FEC225778F9DFEB /* SessionCompletionAdapterTests.swift in Sources */,
+				F6C862D635D8D9902ED90D3B /* SessionFileTailReaderTests.swift in Sources */,
+				4DC06090CDECE6B432550A8F /* SessionWatchEngineTests.swift in Sources */,
+				0B2FD7254359CCB9F21CA834 /* SystemContextDetectorTests.swift in Sources */,
+				763B430F15B7F56594D53A47 /* SystemSafetyPolicyTests.swift in Sources */,
+				B66E6684163D564123B6AB7E /* TriggerParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77203C550721A8B421C84D46 /* FlightAnimationSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3C61EA1D2AD8FCCBC0D2D64 /* FlightAnimationSpec.swift */; };
+		78B53B23CB3733CBBF0DD9E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */;
+				buildSettings = {
+					ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+					CODE_SIGN_ENTITLEMENTS = "Xcode/FlyBy.entitlements";
+					CODE_SIGN_STYLE = "Automatic";
+					CURRENT_PROJECT_VERSION = "$(FLYBY_CURRENT_PROJECT_VERSION)";
+					DEVELOPMENT_TEAM = "$(FLYBY_DEVELOPMENT_TEAM)";
+					ENABLE_APP_SANDBOX = "YES";
+					ENABLE_DEBUG_DYLIB = "NO";
+					ENABLE_HARDENED_RUNTIME = "YES";
+					ENABLE_INCOMING_NETWORK_CONNECTIONS = "YES";
+					ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = "NO";
+					EXECUTABLE_NAME = "FlyByApp";
+					GENERATE_INFOPLIST_FILE = "NO";
+					INFOPLIST_FILE = "Xcode/Info.plist";
+					LD_RUNPATH_SEARCH_PATHS = (
+						"$(inherited)",
+						"@executable_path/../Frameworks",
+					);
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					MARKETING_VERSION = "$(FLYBY_MARKETING_VERSION)";
+					PRODUCT_BUNDLE_IDENTIFIER = "$(FLYBY_PRODUCT_BUNDLE_IDENTIFIER)";
+					PRODUCT_NAME = "FlyBy";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "NO";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Release;
+		};
+		78BC321A09127588E7605E46 /* ConsoleControlTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82F2712079B89ECC9E9C13E /* ConsoleControlTab.swift */; };
+		7911898F1EA7D3F8C5D847B7 /* FlightUnreadTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightUnreadTrackerTests.swift"; sourceTree = "<group>"; };
+		799FF397ECD20FEBE1E0B7E2 /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/CommandPalette/CommandPaletteView.swift"; sourceTree = "<group>"; };
+		79E080D000E73DA884C9F6F4 /* FlightSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightSchedulerTests.swift"; sourceTree = "<group>"; };
+		7B7B3DAEFB138444EBD93360 /* PassthroughWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = D84D02CF17F07555CD6C9377 /* PassthroughWindow.swift */; };
+		7CA906D1E6DD926D91DE0283 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CAAAFFEA4158C3179E290AFF /* AppLanguage.swift in Sources */,
+				FD513DD8F701C41A70E7E8B6 /* CLIArgumentParser.swift in Sources */,
+				0971D0505291EB09696A9F9D /* CLIBridgeStatus.swift in Sources */,
+				0E1C5DF202C1097B71D462B3 /* CLIInstallCommandFactory.swift in Sources */,
+				C0932452C65C3D068B52FAD6 /* CLITriggerURLFactory.swift in Sources */,
+				23583A108B93D68948DB1D96 /* CommandPaletteState.swift in Sources */,
+				6FA8A9BDE42DF197A2DBE936 /* ConsoleModels.swift in Sources */,
+				77203C550721A8B421C84D46 /* FlightAnimationSpec.swift in Sources */,
+				6DFC4E07F5DBE07D91BD17CE /* FlightHitTesting.swift in Sources */,
+				5364AFD669566A60ADADD23D /* FlightLogStore.swift in Sources */,
+				948F2840F0A5072B10B9782C /* FlightModels.swift in Sources */,
+				982BFA0B7AC9F65A09073F83 /* FlightPresentationSettings.swift in Sources */,
+				92BDE537E34E0F3A164B995E /* FlightScheduler.swift in Sources */,
+				5D2E0355F91BD6A5B6037CEF /* FlightScreenRouting.swift in Sources */,
+				4ECB6A349EA43808A52BC469 /* FlightStats.swift in Sources */,
+				834A90B45030A931336BCA62 /* FlightStatsStore.swift in Sources */,
+				AD6DFF1BB9C900F3933F56C4 /* FlightTimer.swift in Sources */,
+				A2A3CF68B4DF08B3F7124E09 /* FlightTriggerParser.swift in Sources */,
+				F693820797ED06ACEED56996 /* FlightUnreadTracker.swift in Sources */,
+				5B24D51792AECB7BEB59CA66 /* FlyByPortPolicy.swift in Sources */,
+				0AD532BE5937480D2729E93A /* FlyByPreferencesStore.swift in Sources */,
+				63A6BCEC8E1C3E9DB74C706E /* LocalTriggerHTTPRequestParser.swift in Sources */,
+				C490AA373D9D491E9D9807C1 /* LocalTriggerServerLifecycle.swift in Sources */,
+				269D903EA441F1D7AE23098C /* LocalizationCatalog.swift in Sources */,
+				13BF89A5DBE8771FB1B3DBC4 /* SVGPath.swift in Sources */,
+				16916A125E837ABD4ACB74B4 /* SessionCompletionAdapter.swift in Sources */,
+				C7A7F042D954B2434B361F14 /* SessionFileTailReader.swift in Sources */,
+				5FFE4234D44ED91CB8854ED4 /* SessionWatchEngine.swift in Sources */,
+				0B8344C20B11DD762983283B /* SystemContextDetector.swift in Sources */,
+				9C01BA2FC612CBF398291B1F /* SystemSafetyPolicy.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CBE922C1EC276FA79869254 /* FlyBy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Xcode/FlyBy.entitlements"; sourceTree = "<group>"; };
+		7CEC60128D59C9B960420916 /* MenuBarPanelPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB1D254288C62BD4917952E /* MenuBarPanelPresenter.swift */; };
+		7E225AD28C4CD44E46381A77 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/App/AppDelegate.swift"; sourceTree = "<group>"; };
+		7EAF2B975B8F487F193DBE5E /* FlightModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightModels.swift"; sourceTree = "<group>"; };
+		806E81F3C2DF7575920FDC18 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		829CD297CEEAC8A90E9563ED /* LocalizationCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/LocalizationCatalog.swift"; sourceTree = "<group>"; };
+		8314DF89DA1BB62D44B86559 /* AirplaneFlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82E71A37508DCFACAB931AA /* AirplaneFlightView.swift */; };
+		834A90B45030A931336BCA62 /* FlightStatsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7198C1CEFB0B697960C8BC84 /* FlightStatsStore.swift */; };
+		841845D2E49978CA48295081 /* SystemContextDetectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SystemContextDetectorTests.swift"; sourceTree = "<group>"; };
+		8457EEC02F6450B44A6B4849 /* ConsoleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/ConsoleModels.swift"; sourceTree = "<group>"; };
+		86D383FF2C547FDBF4C811B4 /* FlightSourceVisualProfileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D6BAFD29986414329FB4A9 /* FlightSourceVisualProfileTests.swift */; };
+		8719F60725BCF01E49FF8D5F /* CLIArgumentParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A2294CAB9342E79A0770DD7 /* CLIArgumentParserTests.swift */; };
+		877A6BA951A2EA0025A2ABE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					ALWAYS_SEARCH_USER_PATHS = "NO";
+					CLANG_ENABLE_MODULES = "YES";
+					CODE_SIGN_STYLE = "Automatic";
+					DEBUG_INFORMATION_FORMAT = "dwarf";
+					ENABLE_STRICT_OBJC_MSGSEND = "YES";
+					ENABLE_TESTABILITY = "YES";
+					GCC_C_LANGUAGE_STANDARD = "gnu17";
+					GCC_DYNAMIC_NO_PIC = "NO";
+					GCC_OPTIMIZATION_LEVEL = "0";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					MTL_ENABLE_DEBUG_INFO = "INCLUDE_SOURCE";
+					ONLY_ACTIVE_ARCH = "YES";
+					SDKROOT = "macosx";
+					SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+					SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Debug;
+		};
+		89D63F08756A1948E3D4FC05 /* LocalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4CCFACEED766481E2BC0BF /* LocalizationTests.swift */; };
+		8A2294CAB9342E79A0770DD7 /* CLIArgumentParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/CLIArgumentParserTests.swift"; sourceTree = "<group>"; };
+		8A8347C7E051F79732828652 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E225AD28C4CD44E46381A77 /* AppDelegate.swift */; };
+		8DB0EEF52F3D3FB31A16DB2D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5FBEC638CFB524F3979CAC6D /* PrivacyInfo.xcprivacy */; };
+		8E33FCA82FEBBB339043DB37 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 498CB0FF1C0FDE7775A94A99 /* FlyByCLI */;
+			targetProxy = 4DBEE87E17A160C76B0E3566 /* PBXContainerItemProxy */;
+		};
+		8FD08326EA95A1C3C168357E /* SessionCompletionAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SessionCompletionAdapterTests.swift"; sourceTree = "<group>"; };
+		8FE3544EE07922934883CAEF /* ConsoleLogsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F90D4A1312BCF4C377B99875 /* ConsoleLogsTab.swift */; };
+		925A50CD4B66E1CA4F909D3F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C7DCC828D7C2801AD6368C7 /* libFlyByCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92BDE537E34E0F3A164B995E /* FlightScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933F948E7AD6D2A53CF918BF /* FlightScheduler.swift */; };
+		933F948E7AD6D2A53CF918BF /* FlightScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightScheduler.swift"; sourceTree = "<group>"; };
+		93585C09B7F0E993F715E429 /* ConsoleTimerTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177012BFDAA35A6E47A6FCD3 /* ConsoleTimerTab.swift */; };
+		939C87FA7D3C47EAFD034A5F /* LocalTriggerServerLifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/LocalTriggerServerLifecycle.swift"; sourceTree = "<group>"; };
+		948F2840F0A5072B10B9782C /* FlightModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAF2B975B8F487F193DBE5E /* FlightModels.swift */; };
+		959134B361DD7E21ADEA3164 /* Release */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					ALWAYS_SEARCH_USER_PATHS = "NO";
+					CLANG_ENABLE_MODULES = "YES";
+					CODE_SIGN_STYLE = "Automatic";
+					DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+					ENABLE_NS_ASSERTIONS = "NO";
+					ENABLE_STRICT_OBJC_MSGSEND = "YES";
+					GCC_C_LANGUAGE_STANDARD = "gnu17";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					MTL_ENABLE_DEBUG_INFO = "NO";
+					SDKROOT = "macosx";
+					SWIFT_COMPILATION_MODE = "wholemodule";
+					SWIFT_OPTIMIZATION_LEVEL = "-O";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Release;
+		};
+		9595EF3E07ADA0D874BFFB58 /* CommandPaletteState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/CommandPaletteState.swift"; sourceTree = "<group>"; };
+		9642F1047C1002A1EE72F0DB /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7457990DA2FF24430FD945C8 /* AppLanguage.swift */,
+				D2920D78FC13AC89300C0B2C /* CLIArgumentParser.swift */,
+				3849D4D1E5BDCE09C127B438 /* CLIBridgeStatus.swift */,
+				A9933E2AA534FC4A7FF90EA1 /* CLIInstallCommandFactory.swift */,
+				DDC13453FF07D48601E09FA1 /* CLITriggerURLFactory.swift */,
+				9595EF3E07ADA0D874BFFB58 /* CommandPaletteState.swift */,
+				8457EEC02F6450B44A6B4849 /* ConsoleModels.swift */,
+				E3C61EA1D2AD8FCCBC0D2D64 /* FlightAnimationSpec.swift */,
+				F2A703299CF37BAE984C30D1 /* FlightHitTesting.swift */,
+				017CA6659A3C27523656134B /* FlightLogStore.swift */,
+				7EAF2B975B8F487F193DBE5E /* FlightModels.swift */,
+				AC90C1A95BBFBF1027978D8B /* FlightPresentationSettings.swift */,
+				933F948E7AD6D2A53CF918BF /* FlightScheduler.swift */,
+				DDBFC83740F1333E403E40E2 /* FlightScreenRouting.swift */,
+				EAADF915ACA32FD27BDB135A /* FlightStats.swift */,
+				7198C1CEFB0B697960C8BC84 /* FlightStatsStore.swift */,
+				0F136F89860E0AD5FE7696B9 /* FlightTimer.swift */,
+				F50E41DDE66313C90E88EAA8 /* FlightTriggerParser.swift */,
+				9BF01E1A366B5FB382725D66 /* FlightUnreadTracker.swift */,
+				C5F52689A6546BF2B51B36E0 /* FlyByPortPolicy.swift */,
+				F154A51B37A442219C6C74BA /* FlyByPreferencesStore.swift */,
+				254ACF13C05D7C362B2AB065 /* LocalTriggerHTTPRequestParser.swift */,
+				939C87FA7D3C47EAFD034A5F /* LocalTriggerServerLifecycle.swift */,
+				829CD297CEEAC8A90E9563ED /* LocalizationCatalog.swift */,
+				0FB2A31D35D4AB65ED7B96C4 /* SVGPath.swift */,
+				4B8106234F66E1DFF11AA0FB /* SessionCompletionAdapter.swift */,
+				50775CBFD587F9BC6C3925D9 /* SessionFileTailReader.swift */,
+				45A54D7F61784C72E9B557E0 /* SessionWatchEngine.swift */,
+				5EF59183612C5D12987FD46A /* SystemContextDetector.swift */,
+				BCD6E8FAC7FBCCF8E96A91B1 /* SystemSafetyPolicy.swift */,
+				7E225AD28C4CD44E46381A77 /* AppDelegate.swift */,
+				FD7A6829FCD8B4F39BD55996 /* FlightCenter.swift */,
+				D6F40D8FB3F4A18B6D043337 /* FlyByApp.swift */,
+				2AE083BBAA2B3D76B9F855A6 /* FlyByCommands.swift */,
+				799FF397ECD20FEBE1E0B7E2 /* CommandPaletteView.swift */,
+				99903F123E3A1492378019E8 /* CommandPaletteWindowController.swift */,
+				6D838EE3CF9D7A9B0D05648C /* FlightBanner.swift */,
+				566E52EDC1DEAD37EE562B7B /* FlightPreviewBanner.swift */,
+				339581C16D51F0AB8945CDE0 /* FlightVisualColor+SwiftUI.swift */,
+				1F983E5D2A3C00AC2660FDB3 /* GlassMenuControls.swift */,
+				9B5E81FE8892E0967920ED1C /* Trapezoid.swift */,
+				A82F2712079B89ECC9E9C13E /* ConsoleControlTab.swift */,
+				437E966E81087DA17A011A0B /* ConsoleHooksTab.swift */,
+				F90D4A1312BCF4C377B99875 /* ConsoleLogsTab.swift */,
+				6330A73C788774773E76EBBF /* ConsoleStatsTab.swift */,
+				177012BFDAA35A6E47A6FCD3 /* ConsoleTimerTab.swift */,
+				72FE8F9476A2FEBAEDFD8AFF /* FlightLogRow.swift */,
+				A550BD346E7485FE08BB955F /* FlyByMenuView.swift */,
+				A8558C4CA665AB2F0B8D18B2 /* AircraftIcon.swift */,
+				B82E71A37508DCFACAB931AA /* AirplaneFlightView.swift */,
+				ED18A292396436BD958178C0 /* KeyframedMotion.swift */,
+				AC97BD965C6FF9CDB9E22CE2 /* RocketFlightView.swift */,
+				A8D21E11A10F9E71B4F80C7D /* SVGShape.swift */,
+				41F4E3E3ECB3CAB64188750A /* UFOFlightView.swift */,
+				4FDD55B68FD6C7BFEE169CCE /* MenuBarPanelController.swift */,
+				5AB1D254288C62BD4917952E /* MenuBarPanelPresenter.swift */,
+				462FBB9613A6BC20B9082A54 /* LocalTriggerServer.swift */,
+				74AF3592829BBD78B31AF5C8 /* FlightCanvasView.swift */,
+				D84D02CF17F07555CD6C9377 /* PassthroughWindow.swift */,
+				5C97CBD1FBCC46BC18340C37 /* FlyBySettingsView.swift */,
+				45279E57082B8173E8800429 /* SettingsWindowController.swift */,
+				C91CA159032279DC018C869F /* LaunchAtLoginController.swift */,
+				E56412D81C68260EA2CE6F13 /* SystemContextMonitor.swift */,
+				A3A2A46F89F5E55AC4FE7DC9 /* SecurityScopedFolderAccess.swift */,
+				D242FA6FBAD30D045C410A11 /* SessionWatcher.swift */,
+				5008C96351A7ED89BEF54176 /* main.swift */,
+			);
+			name = "Sources";
+			sourceTree = "<group>";
+		};
+		96BF6DC30874022F8D03DA17 /* SVGPathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SVGPathTests.swift"; sourceTree = "<group>"; };
+		97EC4619FE028DD2E78C954E /* FlightLogRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FE8F9476A2FEBAEDFD8AFF /* FlightLogRow.swift */; };
+		982BFA0B7AC9F65A09073F83 /* FlightPresentationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC90C1A95BBFBF1027978D8B /* FlightPresentationSettings.swift */; };
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					FA5DFB4459E99E997BFB2244 = {CreatedOnToolsVersion = 26.5; LastSwiftMigration = 2650; };
+					55693E56A7D0F8851DEE07B4 = {CreatedOnToolsVersion = 26.5; LastSwiftMigration = 2650; };
+					498CB0FF1C0FDE7775A94A99 = {CreatedOnToolsVersion = 26.5; LastSwiftMigration = 2650; };
+					0D1B3F10495B1414BD7CDFA2 = {CreatedOnToolsVersion = 26.5; LastSwiftMigration = 2650; };
+				};
+			};
+			buildConfigurationList = FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for PBXProject */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DF891E785808226D241F246E /* FlyBy */;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 00C45FD35CB0F9C5F764F070 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA5DFB4459E99E997BFB2244 /* FlyByCore */,
+				55693E56A7D0F8851DEE07B4 /* FlyBy */,
+				498CB0FF1C0FDE7775A94A99 /* FlyByCLI */,
+				0D1B3F10495B1414BD7CDFA2 /* FlyByCoreTests */,
+			);
+		};
+		99903F123E3A1492378019E8 /* CommandPaletteWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/CommandPalette/CommandPaletteWindowController.swift"; sourceTree = "<group>"; };
+		9B2E7C2FA1134AF6A8EE0948 /* FlightStatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightStatsTests.swift"; sourceTree = "<group>"; };
+		9B5E81FE8892E0967920ED1C /* Trapezoid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Components/Trapezoid.swift"; sourceTree = "<group>"; };
+		9B77F09AA328D747B62D033A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA5DFB4459E99E997BFB2244 /* FlyByCore */;
+			targetProxy = 139812D0E6F834B40F3F6322 /* PBXContainerItemProxy */;
+		};
+		9BF01E1A366B5FB382725D66 /* FlightUnreadTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightUnreadTracker.swift"; sourceTree = "<group>"; };
+		9C01BA2FC612CBF398291B1F /* SystemSafetyPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD6E8FAC7FBCCF8E96A91B1 /* SystemSafetyPolicy.swift */; };
+		9C4CCFACEED766481E2BC0BF /* LocalizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/LocalizationTests.swift"; sourceTree = "<group>"; };
+		9E07E7A00979F73E02DE92E5 /* SystemSafetyPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SystemSafetyPolicyTests.swift"; sourceTree = "<group>"; };
+		9E8367209D5A839205E4E6D8 /* FlightVisualColor+SwiftUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 339581C16D51F0AB8945CDE0 /* FlightVisualColor+SwiftUI.swift */; };
+		A01E8DB9601F0F3E12D53A84 /* FlightPreviewBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 566E52EDC1DEAD37EE562B7B /* FlightPreviewBanner.swift */; };
+		A2A3CF68B4DF08B3F7124E09 /* FlightTriggerParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50E41DDE66313C90E88EAA8 /* FlightTriggerParser.swift */; };
+		A3A2A46F89F5E55AC4FE7DC9 /* SecurityScopedFolderAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Watch/SecurityScopedFolderAccess.swift"; sourceTree = "<group>"; };
+		A4B28EBB6EC7395A9793310F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A8347C7E051F79732828652 /* AppDelegate.swift in Sources */,
+				CC5150CCF11732780202DBAA /* FlightCenter.swift in Sources */,
+				058C3B00E69B3A6CE0290FB6 /* FlyByApp.swift in Sources */,
+				E091B47384B07A246DBADB84 /* FlyByCommands.swift in Sources */,
+				4AE03652BCD8E294A1FFDCD0 /* CommandPaletteView.swift in Sources */,
+				48595DFBE8B567ECEAD10677 /* CommandPaletteWindowController.swift in Sources */,
+				40D3062085925F3AC0B25016 /* FlightBanner.swift in Sources */,
+				A01E8DB9601F0F3E12D53A84 /* FlightPreviewBanner.swift in Sources */,
+				9E8367209D5A839205E4E6D8 /* FlightVisualColor+SwiftUI.swift in Sources */,
+				609BF1B3374F966182ABCEC1 /* GlassMenuControls.swift in Sources */,
+				74A8817F6A59BFEC7FBEFC3C /* Trapezoid.swift in Sources */,
+				78BC321A09127588E7605E46 /* ConsoleControlTab.swift in Sources */,
+				DF5C889D14E414066238FF80 /* ConsoleHooksTab.swift in Sources */,
+				8FE3544EE07922934883CAEF /* ConsoleLogsTab.swift in Sources */,
+				C0DCF83F4C5FB754BAE5679E /* ConsoleStatsTab.swift in Sources */,
+				93585C09B7F0E993F715E429 /* ConsoleTimerTab.swift in Sources */,
+				97EC4619FE028DD2E78C954E /* FlightLogRow.swift in Sources */,
+				282A1AC07B35D6468E5D36F7 /* FlyByMenuView.swift in Sources */,
+				A59AB9F2D49B7C6C052EE2FF /* AircraftIcon.swift in Sources */,
+				8314DF89DA1BB62D44B86559 /* AirplaneFlightView.swift in Sources */,
+				AA759C547AB56EBE980D954D /* KeyframedMotion.swift in Sources */,
+				597FC413075DB56C0CCBAEA7 /* RocketFlightView.swift in Sources */,
+				5191FEA983D6A4D992CEEA73 /* SVGShape.swift in Sources */,
+				CFE61FCF6DBD49E714A7BCA0 /* UFOFlightView.swift in Sources */,
+				240F4475B33AF9C195746CAE /* MenuBarPanelController.swift in Sources */,
+				7CEC60128D59C9B960420916 /* MenuBarPanelPresenter.swift in Sources */,
+				EB6BC7541E3EDE9E1BB4AD9C /* LocalTriggerServer.swift in Sources */,
+				A747CDD7344BBBF267279C6F /* FlightCanvasView.swift in Sources */,
+				7B7B3DAEFB138444EBD93360 /* PassthroughWindow.swift in Sources */,
+				BD70A1C9F4AAB220AADE20AC /* FlyBySettingsView.swift in Sources */,
+				DAB9650F1C1D1797D5D7A5F0 /* SettingsWindowController.swift in Sources */,
+				1A0CAC9D427F11C8BB2A236B /* LaunchAtLoginController.swift in Sources */,
+				4E4A55156BB342FDED631DF1 /* SystemContextMonitor.swift in Sources */,
+				7355458767D0B1C87624D640 /* SecurityScopedFolderAccess.swift in Sources */,
+				008AECAEE13C54A155804B21 /* SessionWatcher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A550BD346E7485FE08BB955F /* FlyByMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/FlyByMenuView.swift"; sourceTree = "<group>"; };
+		A55E70E9614B969D2AA99F96 /* Release */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					CODE_SIGN_STYLE = "Automatic";
+					DEFINES_MODULE = "YES";
+					MACH_O_TYPE = "staticlib";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					PRODUCT_MODULE_NAME = "FlyByCore";
+					PRODUCT_NAME = "FlyByCore";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Release;
+		};
+		A59AB9F2D49B7C6C052EE2FF /* AircraftIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8558C4CA665AB2F0B8D18B2 /* AircraftIcon.swift */; };
+		A6421C9FBDD25B8E2CA579A6 /* AircraftVariantTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/AircraftVariantTests.swift"; sourceTree = "<group>"; };
+		A747CDD7344BBBF267279C6F /* FlightCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74AF3592829BBD78B31AF5C8 /* FlightCanvasView.swift */; };
+		A82F2712079B89ECC9E9C13E /* ConsoleControlTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/ConsoleControlTab.swift"; sourceTree = "<group>"; };
+		A8558C4CA665AB2F0B8D18B2 /* AircraftIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/AircraftIcon.swift"; sourceTree = "<group>"; };
+		A8D21E11A10F9E71B4F80C7D /* SVGShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/SVGShape.swift"; sourceTree = "<group>"; };
+		A93FC195A7E7B15F75ACEAAE /* Copy flyby CLI helper */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/flyby",
+			);
+			name = "Copy flyby CLI helper";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/MacOS/flyby",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail
+mkdir -p \"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/MacOS\"
+cp \"$BUILT_PRODUCTS_DIR/flyby\" \"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/MacOS/flyby\"
+chmod 755 \"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/MacOS/flyby\"
+";
+		};
+		A94ED1388CEA034792EF5752 /* ReleaseMetadataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8DA79FDFE496F603748BB9 /* ReleaseMetadataTests.swift */; };
+		A9933E2AA534FC4A7FF90EA1 /* CLIInstallCommandFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/CLIInstallCommandFactory.swift"; sourceTree = "<group>"; };
+		AA759C547AB56EBE980D954D /* KeyframedMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED18A292396436BD958178C0 /* KeyframedMotion.swift */; };
+		AC90C1A95BBFBF1027978D8B /* FlightPresentationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightPresentationSettings.swift"; sourceTree = "<group>"; };
+		AC97BD965C6FF9CDB9E22CE2 /* RocketFlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/RocketFlightView.swift"; sourceTree = "<group>"; };
+		AD266A11B79D6CF14EF1428D /* TriggerParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/TriggerParserTests.swift"; sourceTree = "<group>"; };
+		AD6DFF1BB9C900F3933F56C4 /* FlightTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F136F89860E0AD5FE7696B9 /* FlightTimer.swift */; };
+		AE010682B270B0F65965F21A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */;
+				buildSettings = {
+					ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+					CODE_SIGN_ENTITLEMENTS = "Xcode/FlyBy.entitlements";
+					CODE_SIGN_STYLE = "Automatic";
+					CURRENT_PROJECT_VERSION = "$(FLYBY_CURRENT_PROJECT_VERSION)";
+					DEVELOPMENT_TEAM = "$(FLYBY_DEVELOPMENT_TEAM)";
+					ENABLE_APP_SANDBOX = "YES";
+					ENABLE_DEBUG_DYLIB = "NO";
+					ENABLE_HARDENED_RUNTIME = "YES";
+					ENABLE_INCOMING_NETWORK_CONNECTIONS = "YES";
+					ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = "NO";
+					EXECUTABLE_NAME = "FlyByApp";
+					GENERATE_INFOPLIST_FILE = "NO";
+					INFOPLIST_FILE = "Xcode/Info.plist";
+					LD_RUNPATH_SEARCH_PATHS = (
+						"$(inherited)",
+						"@executable_path/../Frameworks",
+					);
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					MARKETING_VERSION = "$(FLYBY_MARKETING_VERSION)";
+					PRODUCT_BUNDLE_IDENTIFIER = "$(FLYBY_PRODUCT_BUNDLE_IDENTIFIER)";
+					PRODUCT_NAME = "FlyBy";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "NO";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Debug;
+		};
+		AE8DA79FDFE496F603748BB9 /* ReleaseMetadataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/ReleaseMetadataTests.swift"; sourceTree = "<group>"; };
+		AFAEC63F41CAF3445805EE5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53DED82A7D69A0737A8DB571 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Xcode/FlyByRelease.xcconfig"; sourceTree = "<group>"; };
+		B66E6684163D564123B6AB7E /* TriggerParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD266A11B79D6CF14EF1428D /* TriggerParserTests.swift */; };
+		B82E71A37508DCFACAB931AA /* AirplaneFlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/AirplaneFlightView.swift"; sourceTree = "<group>"; };
+		B851BA0894303213A5A2DF5C /* FlightSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79E080D000E73DA884C9F6F4 /* FlightSchedulerTests.swift */; };
+		BAE07EBD71CB54A6317C9F65 /* FlightViewInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26D9301F6912C42125E432E /* FlightViewInteractionTests.swift */; };
+		BAE80B8ABFE925A72797514B /* CLIInstallCommandFactoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9ADEDC0777A9AB5AB1186B /* CLIInstallCommandFactoryTests.swift */; };
+		BCD6E8FAC7FBCCF8E96A91B1 /* SystemSafetyPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/SystemSafetyPolicy.swift"; sourceTree = "<group>"; };
+		BD70A1C9F4AAB220AADE20AC /* FlyBySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C97CBD1FBCC46BC18340C37 /* FlyBySettingsView.swift */; };
+		BE9E95927341402D42B9117E /* FlightHitTestingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightHitTestingTests.swift"; sourceTree = "<group>"; };
+		C0932452C65C3D068B52FAD6 /* CLITriggerURLFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDC13453FF07D48601E09FA1 /* CLITriggerURLFactory.swift */; };
+		C0DCF83F4C5FB754BAE5679E /* ConsoleStatsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6330A73C788774773E76EBBF /* ConsoleStatsTab.swift */; };
+		C26D9301F6912C42125E432E /* FlightViewInteractionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightViewInteractionTests.swift"; sourceTree = "<group>"; };
+		C396678899A5D32002D08FED /* FlyByPreferencesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5282328FE91B6FC16B4A99E8 /* FlyByPreferencesStoreTests.swift */; };
+		C43FD5C921663C7B1A7C0840 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA5DFB4459E99E997BFB2244 /* FlyByCore */;
+			targetProxy = 088911A07D929B13C0CC0423 /* PBXContainerItemProxy */;
+		};
+		C46CC67AE577BFA9635D677D /* FlyBy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FlyBy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C490AA373D9D491E9D9807C1 /* LocalTriggerServerLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939C87FA7D3C47EAFD034A5F /* LocalTriggerServerLifecycle.swift */; };
+		C5F52689A6546BF2B51B36E0 /* FlyByPortPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlyByPortPolicy.swift"; sourceTree = "<group>"; };
+		C75F23447F7DB38492F85504 /* ConsoleStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/ConsoleStateTests.swift"; sourceTree = "<group>"; };
+		C7A7F042D954B2434B361F14 /* SessionFileTailReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50775CBFD587F9BC6C3925D9 /* SessionFileTailReader.swift */; };
+		C7AF2CCFE92A2AC3D4D76B32 /* Build configuration list for target:FlyBy */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE010682B270B0F65965F21A /* Debug */,
+				78B53B23CB3733CBBF0DD9E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C85804F67C3C9B6AD46EA1B8 /* Build configuration list for target:FlyByCore */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56456C7D6CA0B60CC155EA23 /* Debug */,
+				A55E70E9614B969D2AA99F96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C91CA159032279DC018C869F /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/System/LaunchAtLoginController.swift"; sourceTree = "<group>"; };
+		CA2D0A9DB8F93FE11E2B9117 /* FlightRequestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/FlightRequestTests.swift"; sourceTree = "<group>"; };
+		CAAAFFEA4158C3179E290AFF /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7457990DA2FF24430FD945C8 /* AppLanguage.swift */; };
+		CC5150CCF11732780202DBAA /* FlightCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD7A6829FCD8B4F39BD55996 /* FlightCenter.swift */; };
+		CFE61FCF6DBD49E714A7BCA0 /* UFOFlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F4E3E3ECB3CAB64188750A /* UFOFlightView.swift */; };
+		D242FA6FBAD30D045C410A11 /* SessionWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Watch/SessionWatcher.swift"; sourceTree = "<group>"; };
+		D2920D78FC13AC89300C0B2C /* CLIArgumentParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/CLIArgumentParser.swift"; sourceTree = "<group>"; };
+		D2A32E658CE722B15AEEF724 /* AircraftVariantTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6421C9FBDD25B8E2CA579A6 /* AircraftVariantTests.swift */; };
+		D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libFlyByCore.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4962423394D19EDA2D5F8C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3B983D05289CFEB03A81C92 /* FlyByRelease.xcconfig */;
+				buildSettings = {
+					CODE_SIGN_ENTITLEMENTS = "Xcode/FlyByCLI.entitlements";
+					CODE_SIGN_STYLE = "Automatic";
+					CREATE_INFOPLIST_SECTION_IN_BINARY = "YES";
+					DEVELOPMENT_TEAM = "$(FLYBY_DEVELOPMENT_TEAM)";
+					ENABLE_APP_SANDBOX = "YES";
+					ENABLE_HARDENED_RUNTIME = "YES";
+					ENABLE_OUTGOING_NETWORK_CONNECTIONS = "YES";
+					GENERATE_INFOPLIST_FILE = "YES";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					OTHER_CODE_SIGN_FLAGS = "$(inherited) -i $(PRODUCT_BUNDLE_IDENTIFIER)";
+					OTHER_SWIFT_FLAGS = "-parse-as-library";
+					PRODUCT_BUNDLE_IDENTIFIER = "$(FLYBY_PRODUCT_BUNDLE_IDENTIFIER).CLI";
+					PRODUCT_MODULE_NAME = "FlyByCLI";
+					PRODUCT_NAME = "flyby";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+				};
+			name = Debug;
+		};
+		D4D193FDFFD5E1FBDA398149 /* FlightAnimationSpecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70CD461186276CF13F6214C7 /* FlightAnimationSpecTests.swift */; };
+		D5126D1A1BA382C521D67107 /* FlightTimerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E29D4568400CE822F60587B /* FlightTimerTests.swift */; };
+		D6F40D8FB3F4A18B6D043337 /* FlyByApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/App/FlyByApp.swift"; sourceTree = "<group>"; };
+		D84D02CF17F07555CD6C9377 /* PassthroughWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Overlay/PassthroughWindow.swift"; sourceTree = "<group>"; };
+		DAB9650F1C1D1797D5D7A5F0 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45279E57082B8173E8800429 /* SettingsWindowController.swift */; };
+		DB1B8F13956C7C839856863C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA5DFB4459E99E997BFB2244;
+			remoteInfo = FlyByCore;
+		};
+		DB41D28241C1B078E56F97E7 /* CommandPaletteStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364400775FFD06AB6AAE6C42 /* CommandPaletteStateTests.swift */; };
+		DDBFC83740F1333E403E40E2 /* FlightScreenRouting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightScreenRouting.swift"; sourceTree = "<group>"; };
+		DDC13453FF07D48601E09FA1 /* CLITriggerURLFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/CLITriggerURLFactory.swift"; sourceTree = "<group>"; };
+		DF5C889D14E414066238FF80 /* ConsoleHooksTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437E966E81087DA17A011A0B /* ConsoleHooksTab.swift */; };
+		DF891E785808226D241F246E /* FlyBy */ = {
+			isa = PBXGroup;
+			children = (
+				9642F1047C1002A1EE72F0DB /* Sources */,
+				22D02A9EFAC9B3FBBAEBE062 /* Resources */,
+				EEFE21A1443933CA4DE017DA /* Tests */,
+				0600DB7788D0392D539B8F7F /* Xcode */,
+				00C45FD35CB0F9C5F764F070 /* Products */,
+			);
+			name = "FlyBy";
+			sourceTree = "<group>";
+		};
+		E091B47384B07A246DBADB84 /* FlyByCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE083BBAA2B3D76B9F855A6 /* FlyByCommands.swift */; };
+		E0A96E55A4EA1B1245A44B27 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AFBF67347CBCFEC630F3594 /* Assets.xcassets in Resources */,
+				8DB0EEF52F3D3FB31A16DB2D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1EE0578D15267062279C74C /* FlyByCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FlyByCoreTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3C61EA1D2AD8FCCBC0D2D64 /* FlightAnimationSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightAnimationSpec.swift"; sourceTree = "<group>"; };
+		E3DA319EE7AA5CB2B96B558D /* Debug */ = {
+			isa = XCBuildConfiguration;
+				buildSettings = {
+					BUNDLE_LOADER = "";
+					CODE_SIGN_STYLE = "Automatic";
+					GENERATE_INFOPLIST_FILE = "YES";
+					MACOSX_DEPLOYMENT_TARGET = "13.0";
+					PRODUCT_BUNDLE_IDENTIFIER = "app.flyby.FlyByCoreTests";
+					PRODUCT_NAME = "FlyByCoreTests";
+					SDKROOT = "macosx";
+					SKIP_INSTALL = "YES";
+					SWIFT_VERSION = "5.9";
+					TEST_HOST = "";
+				};
+			name = Debug;
+		};
+		E56412D81C68260EA2CE6F13 /* SystemContextMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/System/SystemContextMonitor.swift"; sourceTree = "<group>"; };
+		E731851EE5352D806C2EBA36 /* SessionFileTailReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/SessionFileTailReaderTests.swift"; sourceTree = "<group>"; };
+		EA680724E212467AF6A82C19 /* LocalTriggerServerLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/LocalTriggerServerLifecycleTests.swift"; sourceTree = "<group>"; };
+		EA822696618A765255904BB7 /* FlightPresentationSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54265AA6A0189A1F625EA573 /* FlightPresentationSettingsTests.swift */; };
+		EA9ADEDC0777A9AB5AB1186B /* CLIInstallCommandFactoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FlyByCoreTests/CLIInstallCommandFactoryTests.swift"; sourceTree = "<group>"; };
+		EAADF915ACA32FD27BDB135A /* FlightStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightStats.swift"; sourceTree = "<group>"; };
+		EB6BC7541E3EDE9E1BB4AD9C /* LocalTriggerServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 462FBB9613A6BC20B9082A54 /* LocalTriggerServer.swift */; };
+		ED18A292396436BD958178C0 /* KeyframedMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Flights/KeyframedMotion.swift"; sourceTree = "<group>"; };
+		EEFE21A1443933CA4DE017DA /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A6421C9FBDD25B8E2CA579A6 /* AircraftVariantTests.swift */,
+				8A2294CAB9342E79A0770DD7 /* CLIArgumentParserTests.swift */,
+				EA9ADEDC0777A9AB5AB1186B /* CLIInstallCommandFactoryTests.swift */,
+				364400775FFD06AB6AAE6C42 /* CommandPaletteStateTests.swift */,
+				C75F23447F7DB38492F85504 /* ConsoleStateTests.swift */,
+				70CD461186276CF13F6214C7 /* FlightAnimationSpecTests.swift */,
+				BE9E95927341402D42B9117E /* FlightHitTestingTests.swift */,
+				174A653A51316C696134B6B2 /* FlightLogStoreTests.swift */,
+				54265AA6A0189A1F625EA573 /* FlightPresentationSettingsTests.swift */,
+				CA2D0A9DB8F93FE11E2B9117 /* FlightRequestTests.swift */,
+				79E080D000E73DA884C9F6F4 /* FlightSchedulerTests.swift */,
+				64F9CAB8A887701DB206A3E6 /* FlightScreenRoutingTests.swift */,
+				00D6BAFD29986414329FB4A9 /* FlightSourceVisualProfileTests.swift */,
+				9B2E7C2FA1134AF6A8EE0948 /* FlightStatsTests.swift */,
+				2E29D4568400CE822F60587B /* FlightTimerTests.swift */,
+				7911898F1EA7D3F8C5D847B7 /* FlightUnreadTrackerTests.swift */,
+				C26D9301F6912C42125E432E /* FlightViewInteractionTests.swift */,
+				5282328FE91B6FC16B4A99E8 /* FlyByPreferencesStoreTests.swift */,
+				29319B37133303F47A531A23 /* LocalTriggerHTTPRequestParserTests.swift */,
+				EA680724E212467AF6A82C19 /* LocalTriggerServerLifecycleTests.swift */,
+				9C4CCFACEED766481E2BC0BF /* LocalizationTests.swift */,
+				AE8DA79FDFE496F603748BB9 /* ReleaseMetadataTests.swift */,
+				96BF6DC30874022F8D03DA17 /* SVGPathTests.swift */,
+				8FD08326EA95A1C3C168357E /* SessionCompletionAdapterTests.swift */,
+				E731851EE5352D806C2EBA36 /* SessionFileTailReaderTests.swift */,
+				73E2B3B6042A2EB79C0DC5BE /* SessionWatchEngineTests.swift */,
+				841845D2E49978CA48295081 /* SystemContextDetectorTests.swift */,
+				9E07E7A00979F73E02DE92E5 /* SystemSafetyPolicyTests.swift */,
+				AD266A11B79D6CF14EF1428D /* TriggerParserTests.swift */,
+			);
+			name = "Tests";
+			sourceTree = "<group>";
+		};
+		F154A51B37A442219C6C74BA /* FlyByPreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlyByPreferencesStore.swift"; sourceTree = "<group>"; };
+		F1DE8B645771B108E13766E2 /* Build configuration list for target:FlyByCLI */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4962423394D19EDA2D5F8C7 /* Debug */,
+				2D47D5EF4D73EC9F6FE27BF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2A703299CF37BAE984C30D1 /* FlightHitTesting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightHitTesting.swift"; sourceTree = "<group>"; };
+		F50E41DDE66313C90E88EAA8 /* FlightTriggerParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByCore/FlightTriggerParser.swift"; sourceTree = "<group>"; };
+		F693820797ED06ACEED56996 /* FlightUnreadTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF01E1A366B5FB382725D66 /* FlightUnreadTracker.swift */; };
+		F6C862D635D8D9902ED90D3B /* SessionFileTailReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E731851EE5352D806C2EBA36 /* SessionFileTailReaderTests.swift */; };
+		F87F045C4E32A32D652E593F /* ExportOptions-AppStore.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Xcode/ExportOptions-AppStore.plist"; sourceTree = "<group>"; };
+		F90D4A1312BCF4C377B99875 /* ConsoleLogsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/Console/ConsoleLogsTab.swift"; sourceTree = "<group>"; };
+		FA1A5B5476AC2AE14A4D98D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3266C343FCD1DADF63257D2C /* libFlyByCore.a in Frameworks */,
+				4CE552DFBB8D7EA248D925A2 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA5DFB4459E99E997BFB2244 /* FlyByCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C85804F67C3C9B6AD46EA1B8 /* Build configuration list for FlyByCore */;
+			buildPhases = (
+				7CA906D1E6DD926D91DE0283 /* Sources */,
+				6E2228D765A645747D0CA6D7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = FlyByCore;
+			productName = FlyByCore;
+			productReference = D3A0BE19EE9CCE9D2645811E /* libFlyByCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		FB0980AB69924A73B429938A /* FlightLogStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174A653A51316C696134B6B2 /* FlightLogStoreTests.swift */; };
+		FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for project */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				877A6BA951A2EA0025A2ABE8 /* Debug */,
+				959134B361DD7E21ADEA3164 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD513DD8F701C41A70E7E8B6 /* CLIArgumentParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2920D78FC13AC89300C0B2C /* CLIArgumentParser.swift */; };
+		FD7A6829FCD8B4F39BD55996 /* FlightCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/FlyByApp/App/FlightCenter.swift"; sourceTree = "<group>"; };
+		FFC2BCAA7205DAB28559AEDD /* FlightStatsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2E7C2FA1134AF6A8EE0948 /* FlightStatsTests.swift */; };
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

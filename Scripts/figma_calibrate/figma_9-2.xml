@@ -1,0 +1,57 @@
+<frame id="9:2" name="History Concept v2 / Pixel Calibrated Source" x="620" y="80" width="420" height="681">
+  <rounded-rectangle id="9:3" name="Panel body" x="0" y="11.7" width="420" height="668" />
+  <frame id="9:4" name="Popover arrow" x="195" y="0" width="29" height="15" />
+  <frame id="9:6" name="Header plane" x="27.9" y="29.5" width="31.2" height="31.8" />
+  <text id="9:9" name="Header title" x="70.7" y="34.5" width="70" height="27" />
+  <ellipse id="9:10" name="Header ready dot" x="143.8" y="41.8" width="8.5" height="8.5" />
+  <text id="9:11" name="Header status" x="154.3" y="36.8" width="46" height="21" />
+  <frame id="9:12" name="Header settings" x="316.9" y="32.3" width="27.9" height="27.9" />
+  <frame id="9:15" name="Header power" x="365.4" y="32.9" width="25.6" height="26.2" />
+  <rounded-rectangle id="9:18" name="Header divider" x="0" y="75.8" width="420" height="1" />
+  <text id="9:19" name="Today title" x="26.2" y="99.7" width="54" height="25" />
+  <rounded-rectangle id="9:20" name="History card" x="25.6" y="130.3" width="368.7" height="235.6" />
+  <ellipse id="9:21" name="row1 disc" x="41" y="153" width="45" height="45" />
+  <frame id="9:22" name="row1 icon" x="51.2" y="161" width="27.9" height="28.4" />
+  <text id="9:27" name="row1 title" x="101.4" y="150.8" width="248" height="24" />
+  <text id="9:28" name="row1 meta" x="101.4" y="180.2" width="98" height="19" />
+  <rounded-rectangle id="9:29" name="row1 badge" x="196.1" y="179.9" width="34" height="19" />
+  <text id="9:30" name="row1 badge text" x="201.1" y="180.9" width="24" height="15" />
+  <text id="9:31" name="row1 time" x="342" y="162.1" width="40" height="20" />
+  <rounded-rectangle id="9:32" name="row divider 1" x="40.7" y="212.8" width="338.7" height="1" />
+  <ellipse id="9:33" name="row2 disc" x="40.5" y="228.8" width="45" height="45" />
+  <frame id="9:34" name="row2 icon" x="46.8" y="235.1" width="32.3" height="32.3" />
+  <text id="9:39" name="row2 title" x="101.9" y="226.4" width="98" height="24" />
+  <text id="9:40" name="row2 meta" x="101.9" y="256.2" width="100" height="19" />
+  <rounded-rectangle id="9:41" name="row2 badge" x="204.4" y="256.2" width="34" height="19" />
+  <text id="9:42" name="row2 badge text" x="209.4" y="257.2" width="24" height="15" />
+  <text id="9:43" name="row2 time" x="342" y="241.2" width="40" height="20" />
+  <rounded-rectangle id="9:44" name="row divider 2" x="40.7" y="289.1" width="338.7" height="1" />
+  <ellipse id="9:45" name="row3 disc" x="40.7" y="304.8" width="45" height="45" />
+  <frame id="9:46" name="row3 icon" x="46.2" y="311.4" width="32.9" height="31.8" />
+  <text id="9:51" name="row3 title" x="101.9" y="302.1" width="98" height="24" />
+  <text id="9:52" name="row3 meta" x="101.9" y="332" width="100" height="19" />
+  <rounded-rectangle id="9:53" name="row3 badge" x="204.4" y="332" width="34" height="19" />
+  <text id="9:54" name="row3 badge text" x="209.4" y="333" width="24" height="15" />
+  <text id="9:55" name="row3 time" x="342" y="318.1" width="40" height="20" />
+  <text id="9:56" name="Milestone title" x="26.2" y="383.2" width="84" height="25" />
+  <rounded-rectangle id="9:57" name="Milestone card" x="25.6" y="421.7" width="368.7" height="87.4" />
+  <ellipse id="9:58" name="Milestone flights disc" x="47" y="443.5" width="45" height="45" />
+  <frame id="9:59" name="Milestone flag icon" x="57.5" y="452.35" width="24" height="27.3" />
+  <text id="9:62" name="Milestone flights value" x="116.4" y="438" width="50" height="31" />
+  <text id="9:63" name="Milestone flights label" x="115.6" y="471.8" width="64" height="20" />
+  <rounded-rectangle id="9:64" name="Milestone vertical divider" x="209.4" y="436.2" width="1" height="60.7" />
+  <ellipse id="9:65" name="Milestone streak disc" x="235" y="443.5" width="45" height="45" />
+  <frame id="9:66" name="Milestone flame icon" x="243.6" y="452.3" width="24" height="29" />
+  <text id="9:69" name="Milestone streak value" x="299.6" y="438" width="26" height="31" />
+  <text id="9:70" name="Milestone streak label" x="299.8" y="471.8" width="76" height="20" />
+  <rounded-rectangle id="9:71" name="Clear history disabled" x="25.6" y="539.2" width="368.7" height="42.9" />
+  <frame id="9:72" name="Clear history trash" x="174.5" y="552.5" width="16" height="16" />
+  <text id="9:77" name="Clear history label" x="198.5" y="549.7" width="68" height="22" />
+  <rounded-rectangle id="9:78" name="Footer divider" x="0" y="602.7" width="420" height="1" />
+  <frame id="9:79" name="Footer timer icon" x="59" y="618.3" width="27.3" height="27.3" />
+  <text id="9:83" name="Footer timer label" x="57.4" y="647.3" width="31" height="18" />
+  <frame id="9:84" name="Footer hooks icon" x="194.4" y="618.3" width="27.9" height="27.9" />
+  <text id="9:88" name="Footer hooks label" x="192.2" y="647.3" width="31" height="18" />
+  <frame id="9:89" name="Footer history icon" x="328.6" y="617.7" width="27.9" height="27.9" />
+  <text id="9:93" name="Footer history label" x="327" y="647.8" width="31" height="18" />
+</frame>

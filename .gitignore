@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM build output
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcarchive
+*.moved-aside
+
+# Release artifacts
+release/
+*.dmg

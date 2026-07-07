@@ -1,0 +1,8 @@
+// FlyBy release metadata.
+// Replace these values before submitting an archive to App Store Connect.
+// Bundle ID must be reverse-DNS, Team ID must be a 10-character Apple Team ID,
+// marketing version should be dotted numeric, and build number should be numeric.
+FLYBY_PRODUCT_BUNDLE_IDENTIFIER = com.sllbailuo.flyby
+FLYBY_DEVELOPMENT_TEAM = YBH6HZ6X6A
+FLYBY_MARKETING_VERSION = 1.0
+FLYBY_CURRENT_PROJECT_VERSION = 2
